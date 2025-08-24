@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ghar Se Perfect - Real Home Food, From Real Kitchens</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: '#FFF8E7',
+                        warmOrange: '#FF8C42',
+                        earthyGreen: '#6B8E23',
+                        softBrown: '#D2B48C'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Poppins', sans-serif; }
+        .hero-bg {
+            background: linear-gradient(135deg, #FFF8E7 0%, #FFE4B5 100%);
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body class="bg-cream">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold text-earthyGreen">🏠 Ghar Se </span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-warmOrange transition-colors">Home</a>
+                    <a href="#order" class="text-gray-700 hover:text-warmOrange transition-colors">Order Meals</a>
+                    <a href="#chefs" class="text-gray-700 hover:text-warmOrange transition-colors">Join as Chef</a>
+                    <a href="#about" class="text-gray-700 hover:text-warmOrange transition-colors">About</a>
+                    <a href="#contact" class="text-gray-700 hover:text-warmOrange transition-colors">Contact</a>
+                </div>
+                <div class="flex space-x-4">
+                    <button onclick="showLogin()" class="text-earthyGreen hover:text-warmOrange transition-colors">Login</button>
+                    <button onclick="showSignup()" class="bg-warmOrange text-white px-4 py-2 rounded-lg hover:bg-orange-600 transition-colors">Sign Up</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h1 class="text-5xl font-bold text-gray-800 mb-6">Real Home Food, From Real Kitchens</h1>
+                    <p class="text-xl text-gray-600 mb-8">Maa ka pyaar, seedha ghar se aap tak. Fresh, healthy, and authentic meals prepared by verified home chefs in your neighborhood.</p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button onclick="scrollToSection('order')" class="bg-warmOrange text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-orange-600 transition-colors">Order Now</button>
+                        <button onclick="scrollToSection('chefs')" class="border-2 border-earthyGreen text-earthyGreen px-8 py-4 rounded-lg text-lg font-semibold hover:bg-earthyGreen hover:text-white transition-colors">Become a Chef</button>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <div class="bg-white rounded-2xl p-8 shadow-xl">
+                        <div class="text-6xl mb-4">👩‍🍳</div>
+                        <h3 class="text-2xl font-semibold text-gray-800 mb-2">Fresh Daily Meals</h3>
+                        <p class="text-gray-600">Cooked with love, delivered with care</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-center text-gray-800 mb-16">How It Works</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center card-hover bg-cream p-8 rounded-2xl">
+                    <div class="text-5xl mb-4">🍳</div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-800">Home Chefs Cook Fresh</h3>
+                    <p class="text-gray-600">Verified home chefs prepare authentic meals using fresh ingredients and traditional recipes.</p>
+                </div>
+                <div class="text-center card-hover bg-cream p-8 rounded-2xl">
+                    <div class="text-5xl mb-4">🚚</div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-800">We Pick Up & Deliver</h3>
+                    <p class="text-gray-600">Our delivery partners ensure your meals reach you hot, fresh, and on time.</p>
+                </div>
+                <div class="text-center card-hover bg-cream p-8 rounded-2xl">
+                    <div class="text-5xl mb-4">😋</div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-800">You Enjoy Ghar Ka Khana</h3>
+                    <p class="text-gray-600">Savor the taste of home-cooked meals without the hassle of cooking.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Meals / Subscription Plans -->
+    <section id="order" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-center text-gray-800 mb-4">Choose Your Meal Plan</h2>
+            <p class="text-xl text-center text-gray-600 mb-16">Subscribe to meals from just ₹99/day</p>
+            
+            <div class="grid md:grid-cols-3 gap-8 mb-12">
+                <!-- Daily Plan -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg card-hover border-2 border-transparent hover:border-warmOrange">
+                    <div class="text-center">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Daily Plan</h3>
+                        <div class="text-4xl font-bold text-warmOrange mb-4">₹120-150</div>
+                        <p class="text-gray-600 mb-6">Per meal</p>
+                        <ul class="text-left space-y-3 mb-8">
+                            <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Fresh daily meals</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> No commitment</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Order as needed</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Multiple cuisines</li>
+                        </ul>
+                        <button onclick="selectPlan('daily')" class="w-full bg-warmOrange text-white py-3 rounded-lg font-semibold hover:bg-orange-600 transition-colors">Select Daily</button>
+                    </div>
+                </div>
+
+                <!-- Weekly Plan -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg card-hover border-2 border-warmOrange relative">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-warmOrange text-white px-4 py-1 rounded-full text-sm font-semibold">Most Popular</div>
+                    <div class="text-center">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Weekly Plan</h3>
+                        <div class="text-4xl font-bold text-warmOrange mb-4">₹799</div>
+                        <p class="text-gray-600 mb-6">7 meals package</p>
+                        <ul class="text-left space-y-3 mb-8">
+                            <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Save ₹15 per meal</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Flexible scheduling</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Pause anytime</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Priority delivery</li>
+                        </ul>
+                        <button onclick="selectPlan('weekly')" class="w-full bg-warmOrange text-white py-3 rounded-lg font-semibold hover:bg-orange-600 transition-colors">Select Weekly</button>
+                    </div>
+                </div>
+
+                <!-- Monthly Plan -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg card-hover border-2 border-transparent hover:border-warmOrange">
+                    <div class="text-center">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Monthly Plan</h3>
+                        <div class="text-4xl font-bold text-warmOrange mb-4">₹2,999</div>
+                        <p class="text-gray-600 mb-6">30 meals (₹100/meal)</p>
+                        <ul class="text-left space-y-3 mb-8">
+                            <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Best value - Save ₹50/meal</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Free customization</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Dedicated chef</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Premium support</li>
+                        </ul>
+                        <button onclick="selectPlan('monthly')" class="w-full bg-warmOrange text-white py-3 rounded-lg font-semibold hover:bg-orange-600 transition-colors">Select Monthly</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Meal Customization -->
+            <div class="bg-white rounded-2xl p-8 shadow-lg">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6 text-center">Customize Your Meals</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="text-center p-4 bg-cream rounded-lg">
+                        <div class="text-2xl mb-2">🥬</div>
+                        <p class="font-semibold">Veg/Non-Veg</p>
+                    </div>
+                    <div class="text-center p-4 bg-cream rounded-lg">
+                        <div class="text-2xl mb-2">🌶️</div>
+                        <p class="font-semibold">Spice Level</p>
+                    </div>
+                    <div class="text-center p-4 bg-cream rounded-lg">
+                        <div class="text-2xl mb-2">🧄</div>
+                        <p class="font-semibold">No Onion/Garlic</p>
+                    </div>
+                    <div class="text-center p-4 bg-cream rounded-lg">
+                        <div class="text-2xl mb-2">💧</div>
+                        <p class="font-semibold">Less Oil</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- For Home Chefs -->
+    <section id="chefs" class="py-20 bg-earthyGreen text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold mb-6">Turn Your Kitchen Into an Income Source</h2>
+                    <p class="text-xl mb-8 opacity-90">Cook what you love, we handle delivery and customers. Join thousands of women earning from home.</p>
+                    
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-center">
+                            <span class="text-warmOrange mr-3">💰</span>
+                            <span>Earn ₹15,000 - ₹40,000 per month</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-warmOrange mr-3">⏰</span>
+                            <span>Flexible working hours</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-warmOrange mr-3">📚</span>
+                            <span>Free training & packaging support</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-warmOrange mr-3">🏆</span>
+                            <span>Build your culinary reputation</span>
+                        </div>
+                    </div>
+                    
+                    <button onclick="showChefRegistration()" class="bg-warmOrange text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-orange-600 transition-colors">Apply as Home Chef</button>
+                </div>
+                <div class="bg-white bg-opacity-10 rounded-2xl p-8">
+                    <h3 class="text-2xl font-bold mb-6">Chef Requirements</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-center"><span class="text-warmOrange mr-2">✓</span> Clean, hygienic kitchen</li>
+                        <li class="flex items-center"><span class="text-warmOrange mr-2">✓</span> Passion for cooking</li>
+                        <li class="flex items-center"><span class="text-warmOrange mr-2">✓</span> Available 4+ hours daily</li>
+                        <li class="flex items-center"><span class="text-warmOrange mr-2">✓</span> Basic smartphone skills</li>
+                        <li class="flex items-center"><span class="text-warmOrange mr-2">✓</span> Valid ID proof</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-center text-gray-800 mb-16">Why Choose Ghar Se Perfect?</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="bg-cream rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-6">
+                        <span class="text-3xl">🏥</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-800">Healthier Than Restaurants</h3>
+                    <p class="text-gray-600">Home-cooked meals with less oil, fresh ingredients, and no preservatives.</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-cream rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-6">
+                        <span class="text-3xl">👩‍💼</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-800">Supports Women Empowerment</h3>
+                    <p class="text-gray-600">Every order helps women entrepreneurs earn from their culinary skills.</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-cream rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-6">
+                        <span class="text-3xl">💰</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4 text-gray-800">Affordable & Customizable</h3>
+                    <p class="text-gray-600">Quality meals at reasonable prices with options to customize as per your taste.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-center text-gray-800 mb-16">What Our Customers Say</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl p-8 shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="text-2xl mr-3">👨‍🎓</div>
+                        <div>
+                            <h4 class="font-semibold">Rahul Sharma</h4>
+                            <p class="text-sm text-gray-600">Engineering Student</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700">"Finally found ghar ka khana away from home! The monthly plan saves me so much money and the food tastes just like mom's cooking."</p>
+                    <div class="flex text-warmOrange mt-4">★★★★★</div>
+                </div>
+                <div class="bg-white rounded-2xl p-8 shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="text-2xl mr-3">👩‍💼</div>
+                        <div>
+                            <h4 class="font-semibold">Priya Patel</h4>
+                            <p class="text-sm text-gray-600">Working Professional</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700">"As a working mom, this service is a lifesaver! Fresh, healthy meals delivered on time. My kids love the variety too."</p>
+                    <div class="flex text-warmOrange mt-4">★★★★★</div>
+                </div>
+                <div class="bg-white rounded-2xl p-8 shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="text-2xl mr-3">👨‍👩‍👧‍👦</div>
+                        <div>
+                            <h4 class="font-semibold">Amit & Sunita</h4>
+                            <p class="text-sm text-gray-600">Young Parents</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700">"Perfect for our busy lifestyle. The chefs are so accommodating with our dietary restrictions. Highly recommended!"</p>
+                    <div class="flex text-warmOrange mt-4">★★★★★</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold text-gray-800 mb-6">About Ghar Se Perfect</h2>
+                    <p class="text-lg text-gray-600 mb-6">We believe that everyone deserves access to healthy, home-cooked meals, regardless of their busy lifestyle. Founded with the mission to connect skilled home chefs with food lovers, we're building India's most trusted home-food delivery platform.</p>
+                    <p class="text-lg text-gray-600 mb-8">Our vision is to empower women entrepreneurs while bringing the comfort of ghar ka khana to every doorstep. Every meal ordered supports a local home chef and promotes sustainable, healthy eating habits.</p>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-warmOrange">500+</div>
+                            <p class="text-gray-600">Home Chefs</p>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-warmOrange">10,000+</div>
+                            <p class="text-gray-600">Happy Customers</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-cream rounded-2xl p-8 text-center">
+                    <div class="text-6xl mb-4">🏠</div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Our Mission</h3>
+                    <p class="text-gray-600">To make authentic, healthy home-cooked food accessible to everyone while empowering women to build successful culinary businesses from their kitchens.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-center text-gray-800 mb-16">Get In Touch</h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">Contact Information</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <span class="text-warmOrange mr-4">📞</span>
+                            <span>+91 98765 43210</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-warmOrange mr-4">📧</span>
+                            <span>hello@gharseperfect.com</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-warmOrange mr-4">📍</span>
+                            <span>Mumbai, Delhi, Bangalore, Pune</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-warmOrange mr-4">💬</span>
+                            <button onclick="openWhatsApp()" class="text-earthyGreen hover:text-warmOrange transition-colors">WhatsApp Support</button>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4">Frequently Asked Questions</h4>
+                        <div class="space-y-3">
+                            <details class="bg-white p-4 rounded-lg">
+                                <summary class="font-semibold cursor-pointer">How do I pause my subscription?</summary>
+                                <p class="mt-2 text-gray-600">You can pause your subscription anytime through your account dashboard or by contacting our support team.</p>
+                            </details>
+                            <details class="bg-white p-4 rounded-lg">
+                                <summary class="font-semibold cursor-pointer">How are chefs verified?</summary>
+                                <p class="mt-2 text-gray-600">All our chefs undergo background verification, kitchen inspection, and food safety training before joining our platform.</p>
+                            </details>
+                            <details class="bg-white p-4 rounded-lg">
+                                <summary class="font-semibold cursor-pointer">What if food is late?</summary>
+                                <p class="mt-2 text-gray-600">We provide real-time tracking and guarantee delivery within the promised time. Late deliveries are compensated with credits.</p>
+                            </details>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-8 shadow-lg">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">Send us a Message</h3>
+                    <form onsubmit="submitContactForm(event)" class="space-y-4">
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Name</label>
+                            <input type="text" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-warmOrange">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Email</label>
+                            <input type="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-warmOrange">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Subject</label>
+                            <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-warmOrange">
+                                <option>General Inquiry</option>
+                                <option>Order Support</option>
+                                <option>Chef Application</option>
+                                <option>Partnership</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Message</label>
+                            <textarea required rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-warmOrange"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-warmOrange text-white py-3 rounded-lg font-semibold hover:bg-orange-600 transition-colors">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chatbot Widget -->
+    <div id="chatbot" class="fixed bottom-6 right-6 z-50">
+        <!-- Chat Toggle Button -->
+        <button id="chatToggle" onclick="toggleChat()" class="bg-warmOrange text-white p-4 rounded-full shadow-lg hover:bg-orange-600 transition-all duration-300 transform hover:scale-110">
+            <span id="chatIcon">💬</span>
+        </button>
+        
+        <!-- Chat Window -->
+        <div id="chatWindow" class="hidden absolute bottom-16 right-0 w-80 bg-white rounded-2xl shadow-2xl border border-gray-200 overflow-hidden">
+            <!-- Chat Header -->
+            <div class="bg-earthyGreen text-white p-4 flex items-center justify-between">
+                <div class="flex items-center">
+                    <div class="w-8 h-8 bg-warmOrange rounded-full flex items-center justify-center mr-3">
+                        <span class="text-sm">🤖</span>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold">Ghar Se Assistant</h4>
+                        <p class="text-xs opacity-90">Online now</p>
+                    </div>
+                </div>
+                <button onclick="toggleChat()" class="text-white hover:text-warmOrange transition-colors">✕</button>
+            </div>
+            
+            <!-- Chat Messages -->
+            <div id="chatMessages" class="h-80 overflow-y-auto p-4 bg-gray-50">
+                <div class="mb-4">
+                    <div class="bg-white p-3 rounded-lg shadow-sm border-l-4 border-warmOrange">
+                        <p class="text-sm text-gray-800">👩‍🍳 Namaste! Welcome to <strong>Ghar Se Perfect</strong>, where real home chefs bring you maa ke haath ka khana. 💛</p>
+                        <p class="text-sm text-gray-600 mt-2">How can I help you today?</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Quick Reply Buttons -->
+            <div id="quickReplies" class="p-3 bg-white border-t border-gray-200">
+                <div class="flex flex-wrap gap-2 mb-3">
+                    <button onclick="sendQuickReply('meal plans')" class="bg-cream text-gray-700 px-3 py-1 rounded-full text-xs hover:bg-warmOrange hover:text-white transition-colors">🍱 Meal Plans</button>
+                    <button onclick="sendQuickReply('today menu')" class="bg-cream text-gray-700 px-3 py-1 rounded-full text-xs hover:bg-warmOrange hover:text-white transition-colors">📋 Today's Menu</button>
+                    <button onclick="sendQuickReply('become chef')" class="bg-cream text-gray-700 px-3 py-1 rounded-full text-xs hover:bg-warmOrange hover:text-white transition-colors">👩‍🍳 Become Chef</button>
+                    <button onclick="sendQuickReply('pricing')" class="bg-cream text-gray-700 px-3 py-1 rounded-full text-xs hover:bg-warmOrange hover:text-white transition-colors">💰 Pricing</button>
+                </div>
+            </div>
+            
+            <!-- Chat Input -->
+            <div class="p-3 bg-white border-t border-gray-200">
+                <div class="flex items-center">
+                    <input type="text" id="chatInput" placeholder="Type your message..." class="flex-1 px-3 py-2 border border-gray-300 rounded-lg text-sm focus:outline-none focus:border-warmOrange" onkeypress="handleChatKeyPress(event)">
+                    <button onclick="sendMessage()" class="ml-2 bg-warmOrange text-white p-2 rounded-lg hover:bg-orange-600 transition-colors">
+                        <span class="text-sm">➤</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-earthyGreen text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">🏠 Ghar Se Perfect</h3>
+                    <p class="opacity-90">Bringing the taste of home to your doorstep, one meal at a time.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 opacity-90">
+                        <li><a href="#home" class="hover:text-warmOrange transition-colors">Home</a></li>
+                        <li><a href="#order" class="hover:text-warmOrange transition-colors">Order Meals</a></li>
+                        <li><a href="#chefs" class="hover:text-warmOrange transition-colors">Join as Chef</a></li>
+                        <li><a href="#about" class="hover:text-warmOrange transition-colors">About Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Support</h4>
+                    <ul class="space-y-2 opacity-90">
+                        <li><a href="#contact" class="hover:text-warmOrange transition-colors">Contact Us</a></li>
+                        <li><a href="#" class="hover:text-warmOrange transition-colors">FAQ</a></li>
+                        <li><a href="#" class="hover:text-warmOrange transition-colors">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-warmOrange transition-colors">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <button class="bg-white bg-opacity-20 p-2 rounded-lg hover:bg-opacity-30 transition-colors">📘</button>
+                        <button class="bg-white bg-opacity-20 p-2 rounded-lg hover:bg-opacity-30 transition-colors">📷</button>
+                        <button class="bg-white bg-opacity-20 p-2 rounded-lg hover:bg-opacity-30 transition-colors">🐦</button>
+                        <button class="bg-white bg-opacity-20 p-2 rounded-lg hover:bg-opacity-30 transition-colors">💬</button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-white border-opacity-20 mt-8 pt-8 text-center opacity-90">
+                <p>&copy; 2024 Ghar Se Perfect. All rights reserved. Made with ❤️ for food lovers.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div id="loginModal" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50">
+        <div class="bg-white rounded-2xl p-8 max-w-md w-full mx-4">
+            <h3 class="text-2xl font-bold text-gray-800 mb-6">Login to Your Account</h3>
+            <form onsubmit="handleLogin(event)" class="space-y-4">
+                <div>
+                    <label class="block text-gray-700 font-semibold mb-2">Email or Phone</label>
+                    <input type="text" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-warmOrange">
+                </div>
+                <div>
+                    <label class="block text-gray-700 font-semibold mb-2">Password</label>
+                    <input type="password" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-warmOrange">
+                </div>
+                <button type="submit" class="w-full bg-warmOrange text-white py-3 rounded-lg font-semibold hover:bg-orange-600 transition-colors">Login</button>
+            </form>
+            <div class="text-center mt-4">
+                <button onclick="closeModal('loginModal')" class="text-gray-600 hover:text-warmOrange transition-colors">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="signupModal" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50">
+        <div class="bg-white rounded-2xl p-8 max-w-md w-full mx-4">
+            <h3 class="text-2xl font-bold text-gray-800 mb-6">Create Your Account</h3>
+            <form onsubmit="handleSignup(event)" class="space-y-4">
+                <div>
+                    <label class="block text-gray-700 font-semibold mb-2">Full Name</label>
+                    <input type="text" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-warmOrange">
+                </div>
+                <div>
+                    <label class="block text-gray-700 font-semibold mb-2">Email</label>
+                    <input type="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-warmOrange">
+                </div>
+                <div>
+                    <label class="block text-gray-700 font-semibold mb-2">Phone Number</label>
+                    <input type="tel" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-warmOrange">
+                </div>
+                <div>
+                    <label class="block text-gray-700 font-semibold mb-2">Password</label>
+                    <input type="password" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-warmOrange">
+                </div>
+                <button type="submit" class="w-full bg-warmOrange text-white py-3 rounded-lg font-semibold hover:bg-orange-600 transition-colors">Sign Up</button>
+            </form>
+            <div class="text-center mt-4">
+                <button onclick="closeModal('signupModal')" class="text-gray-600 hover:text-warmOrange transition-colors">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="chefModal" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50">
+        <div class="bg-white rounded-2xl p-8 max-w-2xl w-full mx-4 max-h-screen overflow-y-auto">
+            <h3 class="text-2xl font-bold text-gray-800 mb-6">Apply as Home Chef</h3>
+            <form onsubmit="handleChefApplication(event)" class="space-y-4">
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-gray-700 font-semibold mb-2">Full Name</label>
+                        <input type="text" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-warmOrange">
+                    </div>
+                    <div>
+                        <label class="block text-gray-700 font-semibold mb-2">Phone Number</label>
+                        <input type="tel" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-warmOrange">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-gray-700 font-semibold mb-2">Email</label>
+                    <input type="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-warmOrange">
+                </div>
+                <div>
+                    <label class="block text-gray-700 font-semibold mb-2">Address</label>
+                    <textarea required rows="3" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-warmOrange"></textarea>
+                </div>
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-gray-700 font-semibold mb-2">Cooking Experience (years)</label>
+                        <select required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-warmOrange">
+                            <option value="">Select experience</option>
+                            <option value="1-3">1-3 years</option>
+                            <option value="3-5">3-5 years</option>
+                            <option value="5-10">5-10 years</option>
+                            <option value="10+">10+ years</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-gray-700 font-semibold mb-2">Meals per day capacity</label>
+                        <select required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-warmOrange">
+                            <option value="">Select capacity</option>
+                            <option value="5-10">5-10 meals</option>
+                            <option value="10-20">10-20 meals</option>
+                            <option value="20-30">20-30 meals</option>
+                            <option value="30+">30+ meals</option>
+                        </select>
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-gray-700 font-semibold mb-2">Specialties (cuisines you cook best)</label>
+                    <textarea required rows="2" placeholder="e.g., North Indian, South Indian, Gujarati, Bengali..." class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-warmOrange"></textarea>
+                </div>
+                <div>
+                    <label class="block text-gray-700 font-semibold mb-2">Why do you want to join Ghar Se Perfect?</label>
+                    <textarea required rows="3" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-warmOrange"></textarea>
+                </div>
+                <div class="flex items-center">
+                    <input type="checkbox" required class="mr-2">
+                    <label class="text-gray-700">I agree to the terms and conditions and confirm that my kitchen meets hygiene standards</label>
+                </div>
+                <button type="submit" class="w-full bg-warmOrange text-white py-3 rounded-lg font-semibold hover:bg-orange-600 transition-colors">Submit Application</button>
+            </form>
+            <div class="text-center mt-4">
+                <button onclick="closeModal('chefModal')" class="text-gray-600 hover:text-warmOrange transition-colors">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Smooth scrolling
+        function scrollToSection(sectionId) {
+            document.getElementById(sectionId).scrollIntoView({
+                behavior: 'smooth'
+            });
+        }
+
+        // Modal functions
+        function showLogin() {
+            document.getElementById('loginModal').classList.remove('hidden');
+            document.getElementById('loginModal').classList.add('flex');
+        }
+
+        function showSignup() {
+            document.getElementById('signupModal').classList.remove('hidden');
+            document.getElementById('signupModal').classList.add('flex');
+        }
+
+        function showChefRegistration() {
+            document.getElementById('chefModal').classList.remove('hidden');
+            document.getElementById('chefModal').classList.add('flex');
+        }
+
+        function closeModal(modalId) {
+            document.getElementById(modalId).classList.add('hidden');
+            document.getElementById(modalId).classList.remove('flex');
+        }
+
+        // Plan selection
+        function selectPlan(planType) {
+            alert(`Great choice! You've selected the ${planType} plan. In a real implementation, this would redirect to the checkout page with your selected plan.`);
+        }
+
+        // Form handlers
+        function handleLogin(event) {
+            event.preventDefault();
+            alert('Login functionality would be implemented here. This is a demo version.');
+            closeModal('loginModal');
+        }
+
+        function handleSignup(event) {
+            event.preventDefault();
+            alert('Account created successfully! Welcome to Ghar Se Perfect. This is a demo version.');
+            closeModal('signupModal');
+        }
+
+        function handleChefApplication(event) {
+            event.preventDefault();
+            alert('Thank you for your application! Our team will review it and contact you within 2-3 business days. This is a demo version.');
+            closeModal('chefModal');
+        }
+
+        function submitContactForm(event) {
+            event.preventDefault();
+            alert('Thank you for your message! We will get back to you within 24 hours. This is a demo version.');
+            event.target.reset();
+        }
+
+        // WhatsApp integration
+        function openWhatsApp() {
+            window.open('https://wa.me/919876543210?text=Hi! I need help with Ghar Se Perfect', '_blank');
+        }
+
+        // Chatbot functionality
+        let chatOpen = false;
+        
+        function toggleChat() {
+            const chatWindow = document.getElementById('chatWindow');
+            const chatIcon = document.getElementById('chatIcon');
+            
+            if (chatOpen) {
+                chatWindow.classList.add('hidden');
+                chatIcon.textContent = '💬';
+                chatOpen = false;
+            } else {
+                chatWindow.classList.remove('hidden');
+                chatIcon.textContent = '✕';
+                chatOpen = true;
+            }
+        }
+
+        function addMessage(message, isUser = false) {
+            const chatMessages = document.getElementById('chatMessages');
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `mb-4 ${isUser ? 'text-right' : ''}`;
+            
+            if (isUser) {
+                messageDiv.innerHTML = `
+                    <div class="inline-block bg-warmOrange text-white p-3 rounded-lg max-w-xs">
+                        <p class="text-sm">${message}</p>
+                    </div>
+                `;
+            } else {
+                messageDiv.innerHTML = `
+                    <div class="bg-white p-3 rounded-lg shadow-sm border-l-4 border-warmOrange max-w-xs">
+                        <p class="text-sm text-gray-800">${message}</p>
+                    </div>
+                `;
+            }
+            
+            chatMessages.appendChild(messageDiv);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+
+        function getBotResponse(userMessage) {
+            const message = userMessage.toLowerCase();
+            
+            if (message.includes('meal plan') || message.includes('subscription') || message.includes('plan')) {
+                return `✨ <strong>Our Meal Plans:</strong><br><br>
+                🍱 <strong>Daily Plan:</strong> ₹120-150 per meal<br>
+                📅 <strong>Weekly Plan:</strong> ₹799 for 7 meals<br>
+                📆 <strong>Monthly Plan:</strong> ₹2,999 for 30 meals<br><br>
+                All plans include fresh home-cooked meals with customization options! Which plan interests you?`;
+            }
+            
+            if (message.includes('menu') || message.includes('food') || message.includes('today')) {
+                return `🍽️ <strong>Today's Menu:</strong><br><br>
+                🥘 Dal Tadka + Rice + Roti<br>
+                🍛 Rajma Chawal<br>
+                🥗 Mixed Veg Sabzi<br>
+                🍗 Chicken Curry (Non-veg)<br>
+                🥛 Fresh Curd<br><br>
+                All meals come with pickle and salad. Want to order?`;
+            }
+            
+            if (message.includes('chef') || message.includes('cook') || message.includes('join')) {
+                return `👩‍🍳 <strong>Become a Home Chef!</strong><br><br>
+                💰 Earn ₹15,000-40,000/month<br>
+                ⏰ Flexible working hours<br>
+                📚 Free training provided<br>
+                🏠 Work from your kitchen<br><br>
+                Requirements: Clean kitchen, cooking passion, 4+ hours daily availability. Ready to apply?`;
+            }
+            
+            if (message.includes('price') || message.includes('cost') || message.includes('pricing')) {
+                return `💰 <strong>Our Pricing:</strong><br><br>
+                📱 <strong>Daily:</strong> ₹120-150 per meal<br>
+                📅 <strong>Weekly:</strong> ₹799 (Save ₹15/meal)<br>
+                📆 <strong>Monthly:</strong> ₹2,999 (Save ₹50/meal)<br><br>
+                Free delivery, customization included! Monthly plan offers best value. Which works for you?`;
+            }
+            
+            if (message.includes('delivery') || message.includes('time') || message.includes('when')) {
+                return `🚚 <strong>Delivery Info:</strong><br><br>
+                ⏰ Lunch: 12:00-2:00 PM<br>
+                🌙 Dinner: 7:00-9:00 PM<br>
+                📍 Free delivery in service areas<br>
+                📱 Real-time tracking available<br><br>
+                We ensure hot, fresh meals reach you on time!`;
+            }
+            
+            if (message.includes('area') || message.includes('location') || message.includes('where')) {
+                return `📍 <strong>Service Areas:</strong><br><br>
+                🏙️ Mumbai, Delhi, Bangalore, Pune<br>
+                🏘️ Expanding to more cities soon<br><br>
+                Enter your pincode to check if we deliver to your area!`;
+            }
+            
+            if (message.includes('order') || message.includes('start') || message.includes('subscribe')) {
+                return `🛒 <strong>Ready to Order?</strong><br><br>
+                1️⃣ Choose your meal plan<br>
+                2️⃣ Select preferences (veg/non-veg)<br>
+                3️⃣ Set delivery time<br>
+                4️⃣ Make payment<br><br>
+                Click "Order Now" button above to get started! Need help with anything specific?`;
+            }
+            
+            if (message.includes('hello') || message.includes('hi') || message.includes('hey')) {
+                return `🙏 Hello! Welcome to Ghar Se Perfect! I'm here to help you with:<br><br>
+                🍱 Meal plans & pricing<br>
+                📋 Today's menu<br>
+                👩‍🍳 Becoming a chef<br>
+                🚚 Delivery info<br><br>
+                What would you like to know?`;
+            }
+            
+            // Default response
+            return `I'd be happy to help! I can assist you with:<br><br>
+            🍱 Meal plans and pricing<br>
+            📋 Menu and food options<br>
+            👩‍🍳 Becoming a home chef<br>
+            🚚 Delivery and ordering<br><br>
+            Just ask me anything about Ghar Se Perfect!`;
+        }
+
+        function sendMessage() {
+            const chatInput = document.getElementById('chatInput');
+            const message = chatInput.value.trim();
+            
+            if (message) {
+                addMessage(message, true);
+                chatInput.value = '';
+                
+                // Simulate typing delay
+                setTimeout(() => {
+                    const response = getBotResponse(message);
+                    addMessage(response);
+                }, 1000);
+            }
+        }
+
+        function sendQuickReply(topic) {
+            addMessage(topic, true);
+            
+            setTimeout(() => {
+                const response = getBotResponse(topic);
+                addMessage(response);
+            }, 1000);
+        }
+
+        function handleChatKeyPress(event) {
+            if (event.key === 'Enter') {
+                sendMessage();
+            }
+        }
+
+        // Close modals when clicking outside
+        window.onclick = function(event) {
+            const modals = ['loginModal', 'signupModal', 'chefModal'];
+            modals.forEach(modalId => {
+                const modal = document.getElementById(modalId);
+                if (event.target === modal) {
+                    closeModal(modalId);
+                }
+            });
+        }
+
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'97434a451128919e',t:'MTc1NjA0MzEyNy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
